@@ -1,4 +1,4 @@
-# Détection de Sarcasme des Tweets: Pipeline de Classification de Texte 💬
+# Détection de Sarcasme des Tweets: Pipeline de Classification de Texte 
 
 ## Objectif du Projet et Proposition de Valeur (Project Objective & Value Proposition)
 
@@ -20,8 +20,8 @@ Le modèle final sélectionné est le **SVM (Support Vector Machine)**, choisi p
 | Étape d'Évaluation (Evaluation Stage) | Modèle Final (Final Model) | Métrique Clé (Key Metric) | Résultat (Result) |
 | :--- | :---: | :---: | :--- |
 | Jeu de Test Final (Données Inédites) | SVM | Précision (Accuracy) | **60%** |
-| Comparaison (Classe Sarcastique) | SVM | Score F1 (F1-Score) | **0.28** |
-| Comparaison (Classe Non Sarcastique) | SVM | Score F1 (F1-Score) | **0.71** |
+| Comparaison (Classe Sarcastique) | SVM | Score F1 (F1-Score) | **0.28%** |
+| Comparaison (Classe Non Sarcastique) | SVM | Score F1 (F1-Score) | **0.71%** |
 
 ### Analyse Critique de la Performance (Critical Performance Analysis - Demonstrating Analytical Depth)
 
